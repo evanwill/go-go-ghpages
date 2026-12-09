@@ -1,18 +1,14 @@
-# Jekyll workshop-template https://github.com/evanwill/workshop-template
-# based on minima theme https://github.com/jekyll/minima
+# Personal academic website, built with Jekyll and GitHub Pages.
+# Based on the workshop template https://github.com/evanwill/workshop-template (cc-by-sa)
 
 title: Sándor Sóvágó
-description: > 
-  Learn about GitHub pages and Jekyll. 
-keywords: "github, github-pages, websites, static gen, hosting, html, workshop, gh-pages"
+description: >
+  Personal website of Sándor Sóvágó: research in applied microeconomics, education policy and school assignment.
 
-url: "https://sovagos.github.io" 
+url: "https://sovagos.github.io"
 
-# author settings for cc-by
-author: Sandor Sovago
+author: Sándor Sóvágó
 github_username: sovagos
-pub_year: 2017
-repo: "https://github.com/sovagos/site"
 
 # Build settings
 markdown: kramdown

@@ -3,12 +3,9 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>{% if page.title %}{{ page.title | escape }}{% else %}{{ site.title | escape }}{% endif %}</title>
+  <title>{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}</title>
   <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 160 | escape }}">
-  <meta name="keywords" content="Git, version control, code, workshop">
-  <meta name="author" content="Evan Will, University of Idaho Library">
+  <meta name="author" content="{{ site.author | escape }}">
 
   <link rel="stylesheet" href="{{ "/css/main.css" | prepend: site.url }}">
-
-  {% include google-analytics.html %}
 </head>

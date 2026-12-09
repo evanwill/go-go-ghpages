@@ -1,18 +1,26 @@
-# go-go-ghpages
+# sovagos.github.io
 
-An intro workshop about GitHub Pages and Jekyll. 
+Personal website of Sándor Sóvágó, built with [Jekyll](https://jekyllrb.com/) and hosted on GitHub Pages: https://sovagos.github.io
 
-https://evanwill.github.io/go-go-ghpages/
+## Structure
 
-# Build a Website with Jekyll and GitHub Pages 
+| File | Content |
+|------|---------|
+| `index.md` | Home page |
+| `1-research.md` | Publications and working papers |
+| `2-basic.md` | Teaching |
+| `3-CV.md` | CV |
+| `4-policy.md` | Policy work |
+| `5-contact.md` | Contact |
 
-With [GitHub pages](https://pages.github.com/) and [Jekyll](https://jekyllrb.com/) you can quickly create and publish a website for free! 
-It is an ideal solution for creating a simple project or personal site to highlight your academic work. 
+Navigation order follows the filename prefixes.
 
-This workshop will introduce the basics of using the popular static website generator Jekyll integrated with GitHub pages. 
-You will learn how to set up a project repository, write content in Markdown, and publish your site, all using GitHub's user friendly web interface. 
-Advanced usage of Jekyll for local web development is introduced final section.
+## Local preview
 
-### Hosted at [University of Idaho Library](http://www.lib.uidaho.edu/) April 2017
+```
+bundle exec jekyll serve
+```
 
-> licensed [cc-by-sa](https://creativecommons.org/licenses/by-sa/4.0/) <a href="https://github.com/evanwill">evan will</a> 2017
+## Credits
+
+Based on the [workshop-template](https://github.com/evanwill/workshop-template) by [Evan Will](https://github.com/evanwill), licensed [cc-by-sa](https://creativecommons.org/licenses/by-sa/4.0/).
